@@ -1,0 +1,16 @@
+{
+  "name": "quotelane",
+  "version": "1.0.0",
+  "description": "QuoteLane — freight quote email parser and margin engine for small brokers.",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
